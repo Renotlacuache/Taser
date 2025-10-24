@@ -1,0 +1,114 @@
+###############################
+# Archivos de compilación (.NET)
+###############################
+bin/
+obj/
+out/
+build/
+dist/
+store/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+*.tmp
+*.bak
+
+###############################
+# Configuración de Visual Studio / VSCode
+###############################
+.vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+*.csproj.user
+*.vbproj.user
+*.dbmdl
+
+###############################
+# Archivos de proyecto .NET
+###############################
+project.lock.json
+project.fragment.lock.json
+artifacts/
+TestResults/
+PublishProfiles/
+*.pubxml
+*.publishproj
+
+###############################
+# Archivos generados automáticamente
+###############################
+*.Designer.cs
+*.Designer.vb
+*.resx
+*.resources
+*.manifest
+*.vshost.*
+_ReSharper*/
+*.ncrunchsolution
+*.ncrunchproject
+*.nupkg
+packages/
+*.vsix
+*.psess
+*.vsp
+*.vspscc
+*.opendb
+*.db
+
+###############################
+# NetBeans / IntelliJ / JetBrains
+###############################
+.idea/
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbi/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+###############################
+# Librerías externas y dependencias
+###############################
+lib/
+packages/
+node_modules/
+*.jar
+
+###############################
+# Otros temporales
+###############################
+*.class
+*.swp
+*.orig
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+*.old
+*.backup
+
+###############################
+# Archivos específicos de sistema
+###############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
